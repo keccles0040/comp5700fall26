@@ -1,0 +1,28 @@
+name: tests
+
+# GitHub cannot observe a local `git pull`, so the tests run on every event
+# that changes what a contributor or fork pulls: pushes and pull requests
+# (including pushes to forks), plus a manual trigger.
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies (CPU-only torch)
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+
+      - name: Run Task-1 and Task-2 tests
+        run: python -m pytest -v

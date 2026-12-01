@@ -1,0 +1,7 @@
+comp5700-venv/
+__pycache__/
+.pytest_cache/
+build/
+dist/
+.idea/
+*.pyc

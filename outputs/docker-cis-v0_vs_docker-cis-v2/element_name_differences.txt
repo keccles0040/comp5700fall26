@@ -1,0 +1,133 @@
+all signed artifacts are validated
+apparmor profile is enabled if applicable
+apparmor/selinux profile enablement
+auditing configured for docker files and directories - docker sock
+auditing configured for docker files and directories - docker socket
+auto-lock key rotation
+auto-lock mode for swarm manager
+base image trust
+cgroup limit
+cgroup pid limit
+container health check
+container health monitoring
+container network namespace
+container ports
+container restart policy
+container sprawl
+container sprawl prevention
+container user creation
+containerd socket file
+containerd socket file ownership
+containerd socket file permissions
+containerd socket ownership
+containerd socket permissions
+containers use only trusted base images
+content trust
+content trust for docker
+content trust for docker is enabled
+copy command
+copy is used instead of add in dockerfiles
+copy vs add
+daemon json file
+daemon json file ownership
+default seccomp profile
+devicemapper storage driver
+docker bridge
+docker bridge configuration
+docker client command authorization
+docker client commands
+docker client commands authorization
+docker content trust
+docker daemon non-root
+docker exec command privileges
+docker exec privileged
+docker exec user root
+docker file permissions
+docker image version
+docker image versioning
+docker iptables changes
+docker overlay network encryption
+docker secret management command
+docker secret management commands
+docker secrets
+docker server certificate file permissions
+docker server certificate key file
+docker server certificate key file ownership
+docker service file
+docker service file ownership
+docker service ownership
+docker socket
+docker swarm overlay network encryption
+docker swarm overlay networks
+dockerfile content
+dockerfile instructions
+dockerfile update instructions
+dockerfile update instructions are not allowed
+enable user namespace support
+ensure authorization for docker client commands is enabled
+ensure base device size is not changed until needed
+ensure containers are restricted from acquiring new privileges
+ensure live restore is enabled
+ensure that a daemon-wide custom seccomp profile is applied if appropriate
+ensure the default cgroup usage has been confirmed
+ensure userland proxy is disabled
+etc/default/docker file
+etc/default/docker file ownership
+etc/sysconfig/docker file
+experimental features
+experimental features not implemented in production
+host devices
+host interface
+host system directories
+host user namespaces
+host uts namespace
+image sprawl
+image sprawl prevention
+images are scanned and rebuilt to include security patches
+images scanned and rebuilt
+insecure registries
+ipc namespace
+linux kernel capabilities are restricted within containers
+linux kernel capability restrictions
+number of manager nodes
+only verified packages are installed
+ownership of containerd socket
+ownership of docker file
+package exclusion
+privileged cgroup option
+process namespace
+rotation of management plane traffic
+seccomp profile
+secrets
+secrets are not stored in dockerfiles
+secrets storage
+secure registries
+selinux security options are set if applicable
+setuid and setgid permissions are removed
+signed artifact validation
+signed artifacts
+socket file permissions
+swarm manager auto-lock
+swarm manager auto-lock key rotation
+swarm manager auto-lock mode
+swarm mode
+swarm mode enablement
+swarm mode is not enabled if not needed
+swarm service host interface
+swarm service interface
+swarm services
+tls authentication
+tls authentication for docker daemon
+tls ca certificate file ownership
+trusted base images
+ulimit policy
+unnecessary packages
+unnecessary packages in the container
+update instructions
+user creation
+user root cgroup option
+userland proxy
+userland proxy disabled
+uts namespace
+verified package installation
+verified packages
