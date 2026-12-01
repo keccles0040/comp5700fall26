@@ -1,5 +1,9 @@
 # COMP 5700 Course Project: Security Requirements Change Detector
 
+NOTE: THE PROJECT WAS NOT FULLY COMPLETED. TASK 3 WAS NOT FINISHED IN TIME AND HAS NOT BEEN UPLOADED TO THIS REPO.
+THE PYTHON BINARY FILE WAS TOO LARGE TO UPLOAD TO GITHUB DUE TO SOME CUDA LIBRARIES, IT CAN BE OBTAINED THROUGH THE LINK BELOW
+https://auburnit-my.sharepoint.com/:u:/p/kaidon/IQBlPYt61Qe2R7yDRJM1oQXeAaji9nqRxrW3N8ceGo5E3dQ?e=dtA0b6
+
 This tool finds the key data elements (KDEs) in two CIS Docker Benchmark PDFs
 with an LLM, then reports how those KDEs differ between the two documents.
 
@@ -10,7 +14,7 @@ with an LLM, then reports how those KDEs differ between the two documents.
 | Kaidon Eccles | 904220032 | kae0040@auburn.edu |
 ## LLM used
 
-**Gemma-3-1B** (`google/gemma-3-1b-it`, Hugging Face transformers), with greedy decoding.
+**Gemma-3-1B** `google/gemma-3-1b-it`, with greedy decoding.
 
 ## Repository layout
 
@@ -33,7 +37,7 @@ with an LLM, then reports how those KDEs differ between the two documents.
    - `element_requirement_differences.txt`: `NAME,REQU` rows for requirements that differ.
 3. **Executor (Task-3).** NOT COMPLETED
 
-## Running from source
+## Running from source 
 
 Gemma-3-1B is a gated model. Accept its license at <https://huggingface.co/google/gemma-3-1b-it>, then log in once with `hf auth login`.
 
